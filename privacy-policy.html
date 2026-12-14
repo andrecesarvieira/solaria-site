@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Solaria Kingdom | Estudio ACV</title>
+  <style>
+    :root {
+      --bg: #080a18;
+      --card: #121735;
+      --ink: #050712;
+      --cyan: #38e4ff;
+      --gold: #ffd94a;
+      --mint: #38e59c;
+      --text: #eef3ff;
+      --muted: #b4c2e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #18224f 0%, var(--bg) 62%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 3px solid var(--cyan);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 0 var(--ink);
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--gold);
+      letter-spacing: 0.4px;
+    }
+    .sub {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: #0b0f26;
+      color: var(--text);
+      border: 2px solid var(--cyan);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--cyan);
+      color: var(--ink);
+    }
+    main {
+      background: var(--card);
+      border: 2px solid rgba(56, 228, 255, 0.35);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 0 var(--ink);
+    }
+    h2 {
+      color: var(--cyan);
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--text); }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 229, 156, 0.16);
+      border: 1.5px solid var(--mint);
+      color: var(--mint);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    a { color: var(--gold); }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Solaria Kingdom</h1>
+        <p class="sub">Estudio ACV · com.estudioacv.solariakingdom</p>
+      </div>
+      <div class="lang-bar">
+        <button class="lang-btn active" onclick="setLang('pt', this)">PT-BR</button>
+        <button class="lang-btn" onclick="setLang('en', this)">EN-US</button>
+        <button class="lang-btn" onclick="setLang('es', this)">ES-ES</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- PORTUGUÊS (BRASIL) -->
+      <section id="sec-pt" class="lang-section active">
+        <span class="badge">Zero anúncios · Zero rastreamento · 100% jogável offline</span>
+        <h2>Política de Privacidade</h2>
+        <p><strong>Última atualização:</strong> 14 de dezembro de 2026</p>
+        <p>O <strong>Estudio ACV</strong> desenvolveu o jogo <strong>Solaria Kingdom</strong> (pacote <code>com.estudioacv.solariakingdom</code>) respeitando integralmente a sua privacidade. Esta Política explica de forma transparente como os dados são tratados no aplicativo.</p>
+
+        <h2>1. Dados que NÃO coletamos</h2>
+        <ul>
+          <li><strong>Não</strong> coletamos nome, e-mail, telefone, localização, fotos, contatos ou identificadores de publicidade (AAID/IDFA).</li>
+          <li><strong>Não</strong> exibimos anúncios de terceiros e <strong>não</strong> incluímos SDKs de rastreamento ou venda de dados.</li>
+          <li><strong>Não</strong> exigimos criação de conta ou login para jogar.</li>
+        </ul>
+
+        <h2>2. Armazenamento Local de Progresso</h2>
+        <p>Seu progresso no jogo (fases concluídas, estrelas, moedas solares, preferências de som, idioma e pacotes desbloqueados) é salvo <strong>exclusivamente no armazenamento local do seu dispositivo</strong> (<code>PlayerPrefs</code> / arquivo JSON local) e pode ser incluído no backup nativo do Android caso o backup automático do sistema esteja ativado pelo usuário.</p>
+
+        <h2>3. Compras no Aplicativo (Google Play Billing)</h2>
+        <p>O Solaria Kingdom oferece compras opcionais dentro do aplicativo (como o desbloqueio definitivo de capítulos adicionais) processadas exclusivamente pela <strong>Google Play Store (Google Play Billing)</strong>. O Estudio ACV não recebe, não visualiza e não armazena dados de cartão de crédito ou informações financeiras pessoais; apenas recebemos da Google Play a confirmação de licença do produto adquirido para liberar ou restaurar o conteúdo no seu dispositivo.</p>
+        <p>Para detalhes sobre como o Google processa pagamentos, consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+
+        <h2>4. Privacidade de Crianças e Famílias</h2>
+        <p>O Solaria Kingdom é um jogo de quebra-cabeça livre para todas as idades, sem chat, sem coleta de dados pessoais e sem anúncios comportamentais, em conformidade com a LGPD (Brasil), GDPR (União Europeia) e COPPA (EUA).</p>
+
+        <h2>5. Exclusão de Dados</h2>
+        <p>Como não mantemos servidores próprios com dados pessoais dos jogadores, você pode apagar integralmente todos os dados locais do jogo a qualquer momento usando a opção <strong>"Reiniciar Campanha"</strong> dentro do aplicativo ou desinstalando o Solaria Kingdom / limpando os dados do app nas configurações do Android.</p>
+
+        <h2>6. Contato e Suporte</h2>
+        <p>Em caso de dúvidas, suporte técnico, restauração de compras ou solicitações relacionadas à privacidade, entre em contato pelo e-mail: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a>.</p>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="sec-en" class="lang-section">
+        <span class="badge">Zero Ads · Zero Tracking · Playable Offline</span>
+        <h2>Privacy Policy</h2>
+        <p><strong>Last updated:</strong> December 14, 2026</p>
+        <p><strong>Estudio ACV</strong> built <strong>Solaria Kingdom</strong> (package <code>com.estudioacv.solariakingdom</code>) with your privacy first. This Privacy Policy transparently explains how information is handled in the game.</p>
+
+        <h2>1. Data We Do NOT Collect</h2>
+        <ul>
+          <li>We do <strong>not</strong> collect names, email addresses, phone numbers, precise/coarse location, contacts, photos, or advertising IDs (AAID/IDFA).</li>
+          <li>We do <strong>not</strong> show third-party ads and do <strong>not</strong> bundle behavioral tracking or data-broker SDKs.</li>
+          <li>We do <strong>not</strong> require account registration or login to play.</li>
+        </ul>
+
+        <h2>2. Local Save Data</h2>
+        <p>Your gameplay progress (completed levels, stars, Solar Coins, audio/language preferences, and unlocked packs) is stored <strong>solely on your device</strong> and may participate in Android's native Auto Backup if enabled in your device settings.</p>
+
+        <h2>3. In-App Purchases (Google Play Billing)</h2>
+        <p>Solaria Kingdom offers optional one-time in-app purchases (such as unlocking full story chapters) processed exclusively through <strong>Google Play Billing</strong>. Estudio ACV never sees or stores your payment details; Google Play only provides a purchase entitlement token so the game can unlock and restore your purchased content.</p>
+        <p>See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> for information on how Google processes purchase transactions.</p>
+
+        <h2>4. Children &amp; Families</h2>
+        <p>Solaria Kingdom is a family-friendly puzzle game with no chat, no third-party advertising, and no personal data collection, complying with LGPD, GDPR, and COPPA.</p>
+
+        <h2>5. Data Deletion</h2>
+        <p>Because Estudio ACV does not operate servers storing personal player data, you can permanently delete all local game data at any time via <strong>"Reset Campaign"</strong> inside the app or by clearing app storage / uninstalling Solaria Kingdom from Android settings.</p>
+
+        <h2>6. Contact &amp; Support</h2>
+        <p>For support, purchase restoration help, or privacy inquiries, contact: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a>.</p>
+      </section>
+
+      <!-- ESPAÑOL -->
+      <section id="sec-es" class="lang-section">
+        <span class="badge">Sin anuncios · Sin rastreo · Jugable sin conexión</span>
+        <h2>Política de Privacidad</h2>
+        <p><strong>Última actualización:</strong> 14 de diciembre de 2026</p>
+        <p><strong>Estudio ACV</strong> desarrolló <strong>Solaria Kingdom</strong> (paquete <code>com.estudioacv.solariakingdom</code>) respetando plenamente tu privacidad. Esta política explica de forma transparente cómo se tratan los datos en la aplicación.</p>
+
+        <h2>1. Datos que NO recopilamos</h2>
+        <ul>
+          <li><strong>No</strong> recopilamos nombre, correo electrónico, teléfono, ubicación, fotos, contactos ni identificadores publicitarios (AAID/IDFA).</li>
+          <li><strong>No</strong> mostramos anuncios de terceros ni integramos SDKs de seguimiento publicitario.</li>
+          <li><strong>No</strong> exigimos registro ni inicio de sesión para jugar.</li>
+        </ul>
+
+        <h2>2. Almacenamiento Local</h2>
+        <p>Tu progreso de juego (niveles completados, estrellas, monedas solares, preferencias de audio/idioma y paquetes desbloqueados) se guarda <strong>únicamente de forma local en tu dispositivo</strong>.</p>
+
+        <h2>3. Compras en la Aplicación (Google Play Billing)</h2>
+        <p>Las compras opcionales dentro de la aplicación se procesan exclusivamente a través de <strong>Google Play Billing</strong>. Estudio ACV no accede ni almacena datos de pago; solo recibe la confirmación de licencia de Google Play para desbloquear o restaurar tu contenido.</p>
+        <p>Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> para más información.</p>
+
+        <h2>4. Menores y Familias</h2>
+        <p>Solaria Kingdom es un juego de puzles apto para todos los públicos, sin chat, sin anuncios y sin recopilación de datos personales, en cumplimiento con LGPD, GDPR y COPPA.</p>
+
+        <h2>5. Eliminación de Datos</h2>
+        <p>Al no almacenar datos personales en servidores externos, puedes borrar todos los datos locales en cualquier momento desde <strong>"Reiniciar Campaña"</strong> en el juego o desinstalando la aplicación.</p>
+
+        <h2>6. Contacto y Soporte</h2>
+        <p>Para soporte técnico o consultas de privacidad: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a href="index.html">Solaria Kingdom</a> · <a href="support.html">Suporte / Support</a> · © 2026 Estudio ACV
+    </footer>
+  </div>
+
+  <script>
+    function setLang(code, btn) {
+      document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('sec-' + code).classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    (function autoDetect() {
+      var l = (navigator.language || 'pt').toLowerCase();
+      if (l.startsWith('es')) setLang('es', document.querySelectorAll('.lang-btn')[2]);
+      else if (l.startsWith('en')) setLang('en', document.querySelectorAll('.lang-btn')[1]);
+    })();
+  </script>
+</body>
+</html>
