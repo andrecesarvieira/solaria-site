@@ -1,61 +1,507 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Solaria Kingdom — Estudio ACV</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #18224f 0%, #080a18 65%);
-      color: #eef3ff;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .card {
-      max-width: 640px;
-      width: 100%;
-      background: #121735;
-      border: 3px solid #38e4ff;
-      border-radius: 20px;
-      padding: 36px 28px;
-      box-shadow: 0 10px 0 #050712;
-      text-align: center;
-    }
-    h1 { margin: 0 0 8px; color: #ffd94a; font-size: 2rem; }
-    p { color: #c7d4f4; line-height: 1.6; }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: center;
-      margin-top: 24px;
-    }
-    a.btn {
-      text-decoration: none;
-      background: #38e59c;
-      color: #050712;
-      font-weight: 800;
-      padding: 12px 22px;
-      border-radius: 12px;
-      box-shadow: 0 4px 0 #050712;
-    }
-    a.btn.alt { background: #38e4ff; }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#161528">
+  <meta name="description" content="Solaria Kingdom — Puzzle Match-3 Solarpunk HQ com 100 fases artesanais, 5 zonas ilustradas e zero anúncios, pelo Estudio ACV. Acesse Termos de Uso, Política de Privacidade e Suporte.">
+  <title>Solaria Kingdom | Estudio ACV</title>
+  <link rel="icon" type="image/png" href="assets/icon-solara.png">
+  <link rel="apple-touch-icon" href="assets/icon-solara.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <div class="card">
-    <h1>Solaria Kingdom</h1>
-    <p>Puzzle Match-3 Solarpunk com 100 fases artesanais, 5 zonas ilustradas, história em quadrinhos e reconstrução do reino — desenvolvido pelo <strong>Estudio ACV</strong>.</p>
-    <p><em>Solarpunk Match-3 puzzle adventure with 100 handcrafted stages, 5 illustrated zones, comic story scenes, and kingdom restoration.</em></p>
-    <div class="links">
-      <a class="btn" href="privacy-policy.html">Política de Privacidade / Privacy Policy</a>
-      <a class="btn alt" href="support.html">Suporte / Support</a>
+<body
+  data-title-pt="Solaria Kingdom | Estudio ACV"
+  data-title-en="Solaria Kingdom | Estudio ACV"
+  data-title-es="Solaria Kingdom | Estudio ACV"
+>
+  <a href="#main-content" class="skip-link visually-hidden" data-i18n="skip">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html" data-keep-lang>
+        <img class="brand-icon" src="assets/icon-solara.png" alt="" width="46" height="46">
+        <span class="brand-wordmark">
+          <span class="brand-title">SOLARIA KINGDOM</span>
+          <span class="brand-studio">Estudio ACV</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Principal">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+            <span data-i18n="menu">Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html" aria-current="page" data-keep-lang data-i18n="home">Início</a></li>
+            <li><a href="terms.html" data-keep-lang data-i18n="terms">Termos de Uso</a></li>
+            <li><a href="privacy-policy.html" data-keep-lang data-i18n="privacy">Privacidade</a></li>
+            <li><a href="support.html" data-keep-lang data-i18n="support">Suporte</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn" type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
     </div>
-  </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ======================== PORTUGUÊS (BRASIL) ======================== -->
+    <div data-lang-panel="pt" class="is-active">
+      <section class="hero-home">
+        <div class="container">
+          <div class="hero-stage">
+            <div class="hero-copy">
+              <span class="comic-ribbon">★ PUZZLE MATCH-3 SOLARPUNK HQ ★</span>
+              <img class="hero-logo" src="assets/logo-solaria.png" alt="Solaria Kingdom" width="560" height="381" fetchpriority="high">
+              <h1 class="visually-hidden">Solaria Kingdom — Site Oficial, Termos e Privacidade</h1>
+              <p class="hero-lead">
+                Reacenda o coração de um reino Solarpunk ao lado da Princesa Solara em <strong>100 fases artesanais</strong>, <strong>5 zonas ilustradas</strong>, desafios cronometrados de resgate, história em quadrinhos e reconstrução do reino.
+              </p>
+              <ul class="trust-chips">
+                <li class="trust-chip">✓ Zero Anúncios</li>
+                <li class="trust-chip">✓ 100% Offline</li>
+                <li class="trust-chip">✓ Zero Rastreamento</li>
+              </ul>
+              <div class="cta-row">
+                <a class="btn" href="terms.html" data-keep-lang>TERMOS DE USO</a>
+                <a class="btn btn--cyan" href="privacy-policy.html" data-keep-lang>PRIVACIDADE</a>
+                <a class="btn btn--gold" href="support.html" data-keep-lang>SUPORTE</a>
+              </div>
+            </div>
+
+            <div class="hero-art">
+              <div class="solara-frame">
+                <img src="assets/solara-happy.png" alt="Princesa Solara, protagonista de Solaria Kingdom" width="420" height="420">
+              </div>
+              <div class="gems-orbit" aria-hidden="true">
+                <img src="assets/gem-sun.png" alt="" width="32" height="32">
+                <img src="assets/gem-ruby.png" alt="" width="32" height="32">
+                <img src="assets/gem-sapphire.png" alt="" width="32" height="32">
+                <img src="assets/gem-emerald.png" alt="" width="32" height="32">
+                <img src="assets/gem-amethyst.png" alt="" width="32" height="32">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">DESTAQUES DO REINO</h2>
+            <span class="comic-ribbon comic-ribbon--cyan">ANDROID · PT / EN / ES</span>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--gold">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sun.png" alt="" width="40" height="40" loading="lazy">
+                <h3>100 FASES ÚNICAS</h3>
+              </div>
+              <p>Cinco zonas artesanais com 24 arquiteturas de tabuleiro, portais de luz, esteiras cinéticas, geradores de energia e desafios de resgate da Solara.</p>
+            </article>
+
+            <article class="comic-card comic-card--coral">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-ruby.png" alt="" width="40" height="40" loading="lazy">
+                <h3>COMBOS COREOGRAFADOS</h3>
+              </div>
+              <p>Combine Foguetes, Bombas, Falcões Teleguiados e o Super Orbe 2× com física tátil, som foley de estúdio e 4 cartas de poder táticas.</p>
+            </article>
+
+            <article class="comic-card comic-card--mint">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-emerald.png" alt="" width="40" height="40" loading="lazy">
+                <h3>RECONSTRUA SOLARIA</h3>
+              </div>
+              <p>Ganhe estrelas nas fases para restaurar 10 marcos ilustrados do reino e liberar bônus passivos permanentes na sua campanha.</p>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sapphire.png" alt="" width="40" height="40" loading="lazy">
+                <h3>RESPEITO AO JOGADOR</h3>
+              </div>
+              <p>Prólogo gratuito (Fases 1–20), sem anúncios intrusivos, sem rastreadores e desbloqueio opcional único do Capítulo 1 pela Google Play.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">POR DENTRO DA AVENTURA</h2>
+          </div>
+          <div class="shots-grid">
+            <figure class="shot-card">
+              <img src="assets/shot-gameplay.jpg" alt="Tabuleiro Match-3 com esteira cinética e especiais em Solaria Kingdom" width="450" height="800" loading="lazy">
+              <figcaption>Tabuleiros Táticos &amp; Especiais</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-map.jpg" alt="Mapa da Saga de Solaria Kingdom com 5 zonas ilustradas" width="450" height="800" loading="lazy">
+              <figcaption>Mapa em 5 Zonas Ilustradas</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-kingdom.jpg" alt="Tela de Reconstrução do Reino de Solaria com 10 marcos" width="450" height="800" loading="lazy">
+              <figcaption>Reconstrução dos 10 Marcos</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-story.jpg" alt="História em quadrinhos HQ com a Princesa Solara" width="450" height="800" loading="lazy">
+              <figcaption>História em Quadrinhos HQ</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">CENTRAL LEGAL &amp; TRANSPARÊNCIA</h2>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--mint">
+              <h3>POLÍTICA DE PRIVACIDADE</h3>
+              <p>Zero coleta de dados pessoais, zero anúncios de terceiros, progresso 100% local e conformidade total com LGPD, GDPR e COPPA.</p>
+              <div class="card-link-foot">
+                <a class="btn" href="privacy-policy.html" data-keep-lang>LER POLÍTICA</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <h3>TERMOS DE USO</h3>
+              <p>Regras claras sobre licença pessoal do jogo, prólogo gratuito, compra única opcional via Google Play Billing e atualizações.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--cyan" href="terms.html" data-keep-lang>LER TERMOS</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--gold">
+              <h3>SUPORTE &amp; DÚVIDAS</h3>
+              <p>Restauração de compras, exclusão de dados locais, perguntas frequentes e contato direto com a equipe do Estudio ACV.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--gold" href="support.html" data-keep-lang>ABRIR SUPORTE</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================== ENGLISH (US) ======================== -->
+    <div data-lang-panel="en" hidden>
+      <section class="hero-home">
+        <div class="container">
+          <div class="hero-stage">
+            <div class="hero-copy">
+              <span class="comic-ribbon">★ SOLARPUNK COMIC MATCH-3 PUZZLE ★</span>
+              <img class="hero-logo" src="assets/logo-solaria.png" alt="Solaria Kingdom" width="560" height="381">
+              <h1 class="visually-hidden">Solaria Kingdom — Official Site, Terms &amp; Privacy</h1>
+              <p class="hero-lead">
+                Relight the heart of a Solarpunk kingdom alongside Princess Solara across <strong>100 handcrafted stages</strong>, <strong>5 illustrated zones</strong>, timed rescue challenges, comic story chapters, and kingdom restoration.
+              </p>
+              <ul class="trust-chips">
+                <li class="trust-chip">✓ Zero Ads</li>
+                <li class="trust-chip">✓ 100% Offline</li>
+                <li class="trust-chip">✓ Zero Tracking</li>
+              </ul>
+              <div class="cta-row">
+                <a class="btn" href="terms.html" data-keep-lang>TERMS OF USE</a>
+                <a class="btn btn--cyan" href="privacy-policy.html" data-keep-lang>PRIVACY POLICY</a>
+                <a class="btn btn--gold" href="support.html" data-keep-lang>SUPPORT</a>
+              </div>
+            </div>
+
+            <div class="hero-art">
+              <div class="solara-frame">
+                <img src="assets/solara-happy.png" alt="Princess Solara, heroine of Solaria Kingdom" width="420" height="420">
+              </div>
+              <div class="gems-orbit" aria-hidden="true">
+                <img src="assets/gem-sun.png" alt="" width="32" height="32">
+                <img src="assets/gem-ruby.png" alt="" width="32" height="32">
+                <img src="assets/gem-sapphire.png" alt="" width="32" height="32">
+                <img src="assets/gem-emerald.png" alt="" width="32" height="32">
+                <img src="assets/gem-amethyst.png" alt="" width="32" height="32">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">KINGDOM HIGHLIGHTS</h2>
+            <span class="comic-ribbon comic-ribbon--cyan">ANDROID · PT / EN / ES</span>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--gold">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sun.png" alt="" width="40" height="40" loading="lazy">
+                <h3>100 UNIQUE STAGES</h3>
+              </div>
+              <p>Five handcrafted zones featuring 24 board layouts, light portals, kinetic conveyors, plasma generators, and timed Solara rescue stages.</p>
+            </article>
+
+            <article class="comic-card comic-card--coral">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-ruby.png" alt="" width="40" height="40" loading="lazy">
+                <h3>CHOREOGRAPHED COMBOS</h3>
+              </div>
+              <p>Combine Solar Rockets, Bombs, Homing Falcons, and the Super Orb 2× with tactile physics, studio foley audio, and 4 tactical power cards.</p>
+            </article>
+
+            <article class="comic-card comic-card--mint">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-emerald.png" alt="" width="40" height="40" loading="lazy">
+                <h3>REBUILD SOLARIA</h3>
+              </div>
+              <p>Earn stars across stages to restore 10 illustrated kingdom landmarks and unlock permanent passive bonuses for your saga.</p>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sapphire.png" alt="" width="40" height="40" loading="lazy">
+                <h3>PLAYER-FIRST ETHOS</h3>
+              </div>
+              <p>Free Prologue (Levels 1–20), zero intrusive ads, zero ad trackers, and an optional one-time Chapter 1 unlock through Google Play.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">INSIDE THE ADVENTURE</h2>
+          </div>
+          <div class="shots-grid">
+            <figure class="shot-card">
+              <img src="assets/shot-gameplay.jpg" alt="Solaria Kingdom match-3 board with conveyor belt and special powerups" width="450" height="800" loading="lazy">
+              <figcaption>Tactical Boards &amp; Specials</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-map.jpg" alt="Solaria Kingdom 5-zone illustrated campaign saga map" width="450" height="800" loading="lazy">
+              <figcaption>5 Illustrated Saga Zones</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-kingdom.jpg" alt="Solaria Kingdom restoration screen with 10 landmarks" width="450" height="800" loading="lazy">
+              <figcaption>10 Restorable Landmarks</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-story.jpg" alt="Solaria Kingdom comic-book story panel with Princess Solara" width="450" height="800" loading="lazy">
+              <figcaption>Comic-Book Story Scenes</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">LEGAL &amp; TRANSPARENCY HUB</h2>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--mint">
+              <h3>PRIVACY POLICY</h3>
+              <p>No personal data collection, no third-party ads, 100% local save storage, and full compliance with LGPD, GDPR, and COPPA.</p>
+              <div class="card-link-foot">
+                <a class="btn" href="privacy-policy.html" data-keep-lang>READ POLICY</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <h3>TERMS OF USE</h3>
+              <p>Clear guidelines covering personal game license, free prologue, optional Google Play Billing unlock, and updates.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--cyan" href="terms.html" data-keep-lang>READ TERMS</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--gold">
+              <h3>SUPPORT &amp; FAQ</h3>
+              <p>Purchase restoration, local data deletion, frequently asked questions, and direct contact with Estudio ACV.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--gold" href="support.html" data-keep-lang>OPEN SUPPORT</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================== ESPAÑOL (ES) ======================== -->
+    <div data-lang-panel="es" hidden>
+      <section class="hero-home">
+        <div class="container">
+          <div class="hero-stage">
+            <div class="hero-copy">
+              <span class="comic-ribbon">★ PUZLE MATCH-3 SOLARPUNK CÓMIC ★</span>
+              <img class="hero-logo" src="assets/logo-solaria.png" alt="Solaria Kingdom" width="560" height="381">
+              <h1 class="visually-hidden">Solaria Kingdom — Sitio Oficial, Términos y Privacidad</h1>
+              <p class="hero-lead">
+                Reaviva el corazón de un reino Solarpunk junto a la Princesa Solara en <strong>100 niveles artesanales</strong>, <strong>5 zonas ilustradas</strong>, rescates contrarreloj, historia en cómic y reconstrucción del reino.
+              </p>
+              <ul class="trust-chips">
+                <li class="trust-chip">✓ Sin Anuncios</li>
+                <li class="trust-chip">✓ 100% Sin Conexión</li>
+                <li class="trust-chip">✓ Sin Rastreo</li>
+              </ul>
+              <div class="cta-row">
+                <a class="btn" href="terms.html" data-keep-lang>TÉRMINOS DE USO</a>
+                <a class="btn btn--cyan" href="privacy-policy.html" data-keep-lang>PRIVACIDAD</a>
+                <a class="btn btn--gold" href="support.html" data-keep-lang>SOPORTE</a>
+              </div>
+            </div>
+
+            <div class="hero-art">
+              <div class="solara-frame">
+                <img src="assets/solara-happy.png" alt="Princesa Solara, protagonista de Solaria Kingdom" width="420" height="420">
+              </div>
+              <div class="gems-orbit" aria-hidden="true">
+                <img src="assets/gem-sun.png" alt="" width="32" height="32">
+                <img src="assets/gem-ruby.png" alt="" width="32" height="32">
+                <img src="assets/gem-sapphire.png" alt="" width="32" height="32">
+                <img src="assets/gem-emerald.png" alt="" width="32" height="32">
+                <img src="assets/gem-amethyst.png" alt="" width="32" height="32">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">LO MEJOR DEL REINO</h2>
+            <span class="comic-ribbon comic-ribbon--cyan">ANDROID · PT / EN / ES</span>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--gold">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sun.png" alt="" width="40" height="40" loading="lazy">
+                <h3>100 NIVELES ÚNICOS</h3>
+              </div>
+              <p>Cinco zonas artesanales con 24 diseños de tablero, portales de luz, cintas cinéticas, generadores de plasma y rescates de Solara.</p>
+            </article>
+
+            <article class="comic-card comic-card--coral">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-ruby.png" alt="" width="40" height="40" loading="lazy">
+                <h3>COMBOS COREOGRAFIADOS</h3>
+              </div>
+              <p>Combina Cohetes, Bombas, Halcones Teledirigidos y el Súper Orbe 2× con audio foley de estudio y 4 cartas tácticas de poder.</p>
+            </article>
+
+            <article class="comic-card comic-card--mint">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-emerald.png" alt="" width="40" height="40" loading="lazy">
+                <h3>RECONSTRUYE SOLARIA</h3>
+              </div>
+              <p>Consigue estrellas para restaurar 10 monumentos ilustrados del reino y activar bonificaciones pasivas permanentes.</p>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <div class="card-icon-row">
+                <img class="card-gem" src="assets/gem-sapphire.png" alt="" width="40" height="40" loading="lazy">
+                <h3>RESPETO AL JUGADOR</h3>
+              </div>
+              <p>Prólogo gratuito (Niveles 1–20), sin anuncios intrusivos, sin rastreadores y desbloqueo único opcional del Capítulo 1 vía Google Play.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">DENTRO DE LA AVENTURA</h2>
+          </div>
+          <div class="shots-grid">
+            <figure class="shot-card">
+              <img src="assets/shot-gameplay.jpg" alt="Tablero Match-3 de Solaria Kingdom con cinta cinética y especiales" width="450" height="800" loading="lazy">
+              <figcaption>Tableros Tácticos y Especiales</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-map.jpg" alt="Mapa de la Saga de Solaria Kingdom con 5 zonas ilustradas" width="450" height="800" loading="lazy">
+              <figcaption>Mapa en 5 Zonas Ilustradas</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-kingdom.jpg" alt="Pantalla de reconstrucción del Reino de Solaria con 10 monumentos" width="450" height="800" loading="lazy">
+              <figcaption>Reconstrucción de 10 Monumentos</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/shot-story.jpg" alt="Escena de historia estilo cómic con la Princesa Solara" width="450" height="800" loading="lazy">
+              <figcaption>Historia en Cómic Ilustrado</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">CENTRO LEGAL Y TRANSPARENCIA</h2>
+          </div>
+          <div class="card-grid">
+            <article class="comic-card comic-card--mint">
+              <h3>POLÍTICA DE PRIVACIDAD</h3>
+              <p>Sin recopilación de datos personales, sin anuncios de terceros, guardado 100% local y cumplimiento con LGPD, GDPR y COPPA.</p>
+              <div class="card-link-foot">
+                <a class="btn" href="privacy-policy.html" data-keep-lang>LEER POLÍTICA</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--cyan">
+              <h3>TÉRMINOS DE USO</h3>
+              <p>Normas claras sobre la licencia personal del juego, prólogo gratuito, compra única opcional en Google Play y actualizaciones.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--cyan" href="terms.html" data-keep-lang>LEER TÉRMINOS</a>
+              </div>
+            </article>
+
+            <article class="comic-card comic-card--gold">
+              <h3>SOPORTE Y AYUDA</h3>
+              <p>Restauración de compras, borrado de datos locales, preguntas frecuentes y contacto directo con Estudio ACV.</p>
+              <div class="card-link-foot">
+                <a class="btn btn--gold" href="support.html" data-keep-lang>ABRIR SOPORTE</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2026 <strong>Estudio ACV</strong> · Solaria Kingdom (<code>com.estudioacv.solariakingdom</code>)</div>
+      <ul class="footer-links">
+        <li><a href="index.html" data-keep-lang data-i18n="home">Início</a></li>
+        <li><a href="terms.html" data-keep-lang data-i18n="terms">Termos de Uso</a></li>
+        <li><a href="privacy-policy.html" data-keep-lang data-i18n="privacy">Privacidade</a></li>
+        <li><a href="support.html" data-keep-lang data-i18n="support">Suporte</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>

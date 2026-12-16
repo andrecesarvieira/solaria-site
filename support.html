@@ -1,47 +1,324 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suporte — Solaria Kingdom | Estudio ACV</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #18224f 0%, #080a18 65%);
-      color: #eef3ff;
-      line-height: 1.65;
-      padding: 28px 16px 64px;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; }
-    .card {
-      background: #121735;
-      border: 3px solid #38e4ff;
-      border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 10px 0 #050712;
-    }
-    h1 { margin-top: 0; color: #ffd94a; }
-    h2 { color: #38e4ff; margin-top: 22px; font-size: 1.15rem; }
-    a { color: #ffd94a; }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#161528">
+  <meta name="description" content="Central de Suporte de Solaria Kingdom (Estudio ACV): restauração de compras, exclusão de dados locais, perguntas frequentes e contato oficial.">
+  <title>Suporte | Solaria Kingdom — Estudio ACV</title>
+  <link rel="icon" type="image/png" href="assets/icon-solara.png">
+  <link rel="apple-touch-icon" href="assets/icon-solara.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <div class="wrap">
-    <div class="card">
-      <h1>Suporte — Solaria Kingdom</h1>
-      <p>Precisa de ajuda com o jogo, restauração de compra ou encontrou algum problema? Nossa equipe do <strong>Estudio ACV</strong> responde diretamente por e-mail.</p>
-      <p><strong>E-mail de Suporte / Support Email:</strong> <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a></p>
+<body
+  data-title-pt="Suporte | Solaria Kingdom — Estudio ACV"
+  data-title-en="Support | Solaria Kingdom — Estudio ACV"
+  data-title-es="Soporte | Solaria Kingdom — Estudio ACV"
+>
+  <a href="#main-content" class="skip-link visually-hidden" data-i18n="skip">Pular para o conteúdo principal</a>
 
-      <h2>Restaurar Compras / Restore Purchases</h2>
-      <p>Se você reinstalou o jogo ou trocou de aparelho Android usando a mesma conta Google Play, abra <strong>Pacotes de História</strong> na tela inicial e toque em <strong>Restaurar Compras</strong>.</p>
-      <p><em>If you reinstalled the game or switched Android devices using the same Google Play account, open <strong>Story Packs</strong> on the title screen and tap <strong>Restore Purchases</strong>.</em></p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html" data-keep-lang>
+        <img class="brand-icon" src="assets/icon-solara.png" alt="" width="46" height="46">
+        <span class="brand-wordmark">
+          <span class="brand-title">SOLARIA KINGDOM</span>
+          <span class="brand-studio">Estudio ACV</span>
+        </span>
+      </a>
 
-      <h2>Excluir Dados Locais / Delete Local Data</h2>
-      <p>Você pode apagar seu progresso a qualquer momento tocando em <strong>Reiniciar Campanha</strong> ou limpando o armazenamento do app nas configurações do Android.</p>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Principal">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+            <span data-i18n="menu">Menu</span>
+          </button>
 
-      <p style="margin-top:28px;"><a href="index.html">← Voltar / Back</a> · <a href="privacy-policy.html">Política de Privacidade / Privacy Policy</a></p>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html" data-keep-lang data-i18n="home">Início</a></li>
+            <li><a href="terms.html" data-keep-lang data-i18n="terms">Termos de Uso</a></li>
+            <li><a href="privacy-policy.html" data-keep-lang data-i18n="privacy">Privacidade</a></li>
+            <li><a href="support.html" aria-current="page" data-keep-lang data-i18n="support">Suporte</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn" type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
     </div>
-  </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ======================== PORTUGUÊS (BRASIL) ======================== -->
+    <div data-lang-panel="pt" class="is-active">
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-copy">
+              <span class="comic-ribbon">★ ATENDIMENTO DIRETO · ESTUDIO ACV ★</span>
+              <h1>CENTRAL DE SUPORTE</h1>
+              <p class="page-meta">
+                <span>Precisa restaurar uma compra, tirar dúvidas ou relatar um problema? Fale direto com quem faz o jogo.</span>
+              </p>
+            </div>
+            <div class="page-hero-badge">
+              <div class="page-hero-avatar">
+                <img src="assets/solara-happy.png" alt="Princesa Solara" width="120" height="120" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="comic-card comic-card--gold support-card">
+            <h3>FALE COM O ESTUDIO ACV</h3>
+            <p>Envie seu e-mail informando o modelo do aparelho Android, a versão do app (visível em <em>Configurações</em>) e o que aconteceu. Respondemos pessoalmente.</p>
+            <div class="cta-row support-actions">
+              <a class="btn" href="mailto:andrecesarvieira@hotmail.com?subject=Suporte%20Solaria%20Kingdom">ENVIAR E-MAIL</a>
+              <button class="btn btn--cyan" type="button" data-copy-email="andrecesarvieira@hotmail.com" data-status-target="copy-status-pt">COPIAR E-MAIL</button>
+              <span id="copy-status-pt" class="copy-status" aria-live="polite"></span>
+            </div>
+            <p class="support-email-note">Endereço oficial: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a></p>
+          </div>
+
+          <section aria-labelledby="faq-heading-pt">
+            <div class="section-header">
+              <h2 id="faq-heading-pt" class="section-title">PERGUNTAS FREQUENTES</h2>
+            </div>
+            <div class="faq-accordion">
+              <details open>
+                <summary>Como restaurar minha compra em um novo celular ou após reinstalar?</summary>
+                <div class="faq-body">
+                  <p>Certifique-se de estar conectado à <strong>mesma conta Google Play</strong> usada na compra original. Abra Solaria Kingdom, toque em <strong>Pacotes</strong> na Tela Inicial e selecione <strong>Restaurar Compras</strong>.</p>
+                  <p>Se a licença não aparecer imediatamente, reinicie o aplicativo com acesso à internet ou nos escreva com o número do pedido da Google Play (<code>GPA.XXXX...</code>).</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Como excluir meus dados locais ou reiniciar a campanha?</summary>
+                <div class="faq-body">
+                  <p>Para recomeçar da Fase 1 mantendo suas compras legítimas, toque em <strong>Recomeçar da Fase 1</strong> na Tela Inicial (ou <strong>Resetar Campanha</strong> no menu de pausa).</p>
+                  <p>Para apagar 100% dos arquivos locais do aparelho, acesse <em>Configurações do Android → Apps → Solaria Kingdom → Armazenamento → Limpar dados</em> ou desinstale o jogo.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Posso jogar Solaria Kingdom sem internet?</summary>
+                <div class="faq-body">
+                  <p>Sim! Todas as fases, história em quadrinhos, desafios de resgate e reconstrução do reino funcionam <strong>100% offline</strong>. A internet só é necessária no momento de realizar ou restaurar uma compra na Google Play ou abrir páginas externas.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Como trocar o idioma ou desativar a ajuda automática de jogadas?</summary>
+                <div class="faq-body">
+                  <p>Na Tela Inicial, toque no botão <strong>Idioma (PT / EN / ES)</strong> no topo esquerdo ou abra o ícone de <strong>Configurações</strong> no topo direito para ajustar Som, Música, Vibração, Idioma e Ajuda de Combinações.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Onde posso reler os Termos de Uso e a Política de Privacidade dentro do jogo?</summary>
+                <div class="faq-body">
+                  <p>A qualquer momento em <strong>Configurações → Termos e Privacidade</strong> na Tela Inicial (inclusive offline!), ou diretamente aqui no site oficial.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================== ENGLISH (US) ======================== -->
+    <div data-lang-panel="en" hidden>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-copy">
+              <span class="comic-ribbon">★ DIRECT SUPPORT · ESTUDIO ACV ★</span>
+              <h1>SUPPORT CENTER</h1>
+              <p class="page-meta">
+                <span>Need help restoring a purchase, managing local data, or reporting a bug? Reach the developer directly.</span>
+              </p>
+            </div>
+            <div class="page-hero-badge">
+              <div class="page-hero-avatar">
+                <img src="assets/solara-happy.png" alt="Princess Solara" width="120" height="120">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="comic-card comic-card--gold support-card">
+            <h3>CONTACT ESTUDIO ACV</h3>
+            <p>Include your Android device model, app version (shown in <em>Settings</em>), and a short description of your question. We answer personally.</p>
+            <div class="cta-row support-actions">
+              <a class="btn" href="mailto:andrecesarvieira@hotmail.com?subject=Solaria%20Kingdom%20Support">SEND EMAIL</a>
+              <button class="btn btn--cyan" type="button" data-copy-email="andrecesarvieira@hotmail.com" data-status-target="copy-status-en">COPY EMAIL</button>
+              <span id="copy-status-en" class="copy-status" aria-live="polite"></span>
+            </div>
+            <p class="support-email-note">Official address: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a></p>
+          </div>
+
+          <section aria-labelledby="faq-heading-en">
+            <div class="section-header">
+              <h2 id="faq-heading-en" class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+            </div>
+            <div class="faq-accordion">
+              <details open>
+                <summary>How do I restore my purchase on a new phone or after reinstalling?</summary>
+                <div class="faq-body">
+                  <p>Make sure you are signed into the <strong>same Google Play account</strong> used for the purchase. Open Solaria Kingdom, tap <strong>Packs</strong> on the Title Screen, and tap <strong>Restore Purchases</strong>.</p>
+                  <p>If your unlock does not appear right away, restart the app while online or email us with your Google Play order ID (<code>GPA.XXXX...</code>).</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How do I delete my local data or restart the campaign?</summary>
+                <div class="faq-body">
+                  <p>To restart from Level 1 while keeping legitimate purchases, tap <strong>Restart from Level 1</strong> on the Title Screen (or <strong>Reset Campaign</strong> in the Pause menu).</p>
+                  <p>To wipe 100% of local app files, open <em>Android Settings → Apps → Solaria Kingdom → Storage → Clear data</em> or uninstall the app.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Can I play Solaria Kingdom offline?</summary>
+                <div class="faq-body">
+                  <p>Yes! All stages, comic story scenes, rescue challenges, and kingdom restoration work <strong>100% offline</strong>. Internet is only needed when buying or restoring a Google Play unlock or opening external links.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How do I change the language or toggle auto match hints?</summary>
+                <div class="faq-body">
+                  <p>On the Title Screen, tap the <strong>Language (PT / EN / ES)</strong> button at top-left or open the <strong>Settings</strong> gear icon at top-right to toggle SFX, Music, Vibration, Language, and Match Hints.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Where can I review the Terms of Use and Privacy Policy inside the app?</summary>
+                <div class="faq-body">
+                  <p>Anytime under <strong>Settings → Terms &amp; Privacy</strong> on the Title Screen (including an offline summary!), or right here on the official website.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================== ESPAÑOL (ES) ======================== -->
+    <div data-lang-panel="es" hidden>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-copy">
+              <span class="comic-ribbon">★ SOPORTE DIRECTO · ESTUDIO ACV ★</span>
+              <h1>CENTRO DE SOPORTE</h1>
+              <p class="page-meta">
+                <span>¿Necesitas restaurar una compra, borrar datos o informar un error? Escribe directamente al equipo.</span>
+              </p>
+            </div>
+            <div class="page-hero-badge">
+              <div class="page-hero-avatar">
+                <img src="assets/solara-happy.png" alt="Princesa Solara" width="120" height="120">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="comic-card comic-card--gold support-card">
+            <h3>CONTACTA A ESTUDIO ACV</h3>
+            <p>Indica el modelo de tu dispositivo Android, la versión de la app (visible en <em>Ajustes</em>) y lo ocurrido. Respondemos personalmente.</p>
+            <div class="cta-row support-actions">
+              <a class="btn" href="mailto:andrecesarvieira@hotmail.com?subject=Soporte%20Solaria%20Kingdom">ENVIAR CORREO</a>
+              <button class="btn btn--cyan" type="button" data-copy-email="andrecesarvieira@hotmail.com" data-status-target="copy-status-es">COPIAR CORREO</button>
+              <span id="copy-status-es" class="copy-status" aria-live="polite"></span>
+            </div>
+            <p class="support-email-note">Correo oficial: <a href="mailto:andrecesarvieira@hotmail.com">andrecesarvieira@hotmail.com</a></p>
+          </div>
+
+          <section aria-labelledby="faq-heading-es">
+            <div class="section-header">
+              <h2 id="faq-heading-es" class="section-title">PREGUNTAS FRECUENTES</h2>
+            </div>
+            <div class="faq-accordion">
+              <details open>
+                <summary>¿Cómo restaurar mi compra en un teléfono nuevo o tras reinstalar?</summary>
+                <div class="faq-body">
+                  <p>Inicia sesión con la <strong>misma cuenta de Google Play</strong> de la compra original. Abre Solaria Kingdom, toca <strong>Paquetes</strong> en el Inicio y pulsa <strong>Restaurar Compras</strong>.</p>
+                  <p>Si no aparece de inmediato, reinicia la app con internet o escríbenos con el número de pedido de Google Play (<code>GPA.XXXX...</code>).</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>¿Cómo borrar mis datos locales o reiniciar la campaña?</summary>
+                <div class="faq-body">
+                  <p>Para volver al Nivel 1 manteniendo tus compras, pulsa <strong>Reiniciar Campaña</strong> en el Inicio o en el menú de pausa.</p>
+                  <p>Para eliminar el 100% de los datos locales, ve a <em>Ajustes de Android → Aplicaciones → Solaria Kingdom → Almacenamiento → Borrar datos</em> o desinstala el juego.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>¿Puedo jugar Solaria Kingdom sin conexión a internet?</summary>
+                <div class="faq-body">
+                  <p>¡Sí! Todos los niveles, escenas en cómic, rescates y restauración del reino funcionan <strong>100% sin conexión</strong>. Solo se requiere internet para comprar o restaurar licencias en Google Play.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>¿Cómo cambiar el idioma o desactivar la ayuda automática?</summary>
+                <div class="faq-body">
+                  <p>En la pantalla de Inicio, toca el botón <strong>Idioma (PT / EN / ES)</strong> arriba a la izquierda o abre <strong>Ajustes</strong> arriba a la derecha.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>¿Dónde puedo consultar los Términos y la Política dentro del juego?</summary>
+                <div class="faq-body">
+                  <p>En cualquier momento desde <strong>Ajustes → Términos y Privacidad</strong> en la pantalla de Inicio (incluso sin conexión), o aquí en el sitio oficial.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2026 <strong>Estudio ACV</strong> · Solaria Kingdom (<code>com.estudioacv.solariakingdom</code>)</div>
+      <ul class="footer-links">
+        <li><a href="index.html" data-keep-lang data-i18n="home">Início</a></li>
+        <li><a href="terms.html" data-keep-lang data-i18n="terms">Termos de Uso</a></li>
+        <li><a href="privacy-policy.html" data-keep-lang data-i18n="privacy">Privacidade</a></li>
+        <li><a href="support.html" data-keep-lang data-i18n="support">Suporte</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>
